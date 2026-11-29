@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Marko Sawall</title>
+  <desc id="desc">Sales · Partnerships · Strategic Alliances. GitHub · Microsoft · Xebia. Connecting people, technology and partnerships.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4493f8"/>
+      <stop offset="1" stop-color="#ab7df8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4493f8"/>
+      <stop offset="1" stop-color="#ab7df8"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4493f8" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#4493f8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-purple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ab7df8" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#ab7df8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#262c36"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="1" y="1" width="898" height="388" rx="24"/>
+    </clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; text-anchor: middle; }
+      .hello { font-size: 21px; font-weight: 500; fill: #b7bdc8; letter-spacing: 0.2px; }
+      .name { font-size: 72px; font-weight: 700; fill: #f0f6fc; letter-spacing: -1.5px; }
+      .role { font-size: 28px; font-weight: 500; fill: #b7bdc8; }
+      .eco { font-size: 26px; font-weight: 600; fill: #4493f8; letter-spacing: 0.3px; }
+      .eco .sep { fill: #ab7df8; }
+      .tagline { font-size: 27px; font-style: italic; fill: #f0f6fc; }
+      .edges line { stroke: url(#edge); stroke-width: 1.5; stroke-opacity: 0.55; }
+      .b { fill: #4493f8; }
+      .p { fill: #ab7df8; }
+      .halo { fill: none; stroke: url(#edge); stroke-width: 1.5; opacity: 0.35; }
+      .m { display: none; }
+      /* Narrow rendering (the README content width, not the viewport): larger type, calmer network. */
+      @media (max-width: 560px) {
+        .d { display: none; }
+        .m { display: inline; }
+        .side { display: none; }
+        .bottom { opacity: 0.4; }
+        .hello { font-size: 34px; }
+        .name { font-size: 100px; letter-spacing: -2.5px; }
+        .role { font-size: 46px; letter-spacing: -0.3px; }
+        .eco { font-size: 44px; }
+        .tagline { font-size: 40px; letter-spacing: -0.3px; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="390" fill="#0d1117"/>
+    <rect width="900" height="390" fill="url(#dots)" opacity="0.9"/>
+    <circle cx="200" cy="120" r="280" fill="url(#glow-blue)"/>
+    <circle cx="720" cy="276" r="280" fill="url(#glow-purple)"/>
+    <rect width="900" height="4" fill="url(#accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="389" rx="24" fill="none" stroke="#3d444d"/>
+
+  <g aria-hidden="true">
+    <g class="edges">
+      <line class="top" x1="60" y1="61" x2="180" y2="35"/>
+      <line class="top" x1="180" y1="35" x2="450" y2="24"/>
+      <line class="top" x1="450" y1="24" x2="720" y2="33"/>
+      <line class="top" x1="720" y1="33" x2="840" y2="55"/>
+      <line class="side" x1="60" y1="61" x2="110" y2="166"/>
+      <line class="side" x1="840" y1="55" x2="800" y2="158"/>
+      <line class="side" x1="110" y1="166" x2="50" y2="276"/>
+      <line class="side" x1="800" y1="158" x2="860" y2="268"/>
+      <line class="side" x1="50" y1="276" x2="120" y2="358"/>
+      <line class="side" x1="860" y1="268" x2="790" y2="358"/>
+      <line class="bottom" x1="120" y1="358" x2="300" y2="374"/>
+      <line class="bottom" x1="300" y1="374" x2="600" y2="374"/>
+      <line class="bottom" x1="600" y1="374" x2="790" y2="358"/>
+      <line class="side" x1="180" y1="35" x2="110" y2="166"/>
+      <line class="side" x1="720" y1="33" x2="800" y2="158"/>
+    </g>
+    <circle cx="110" cy="166" r="20" class="halo side"/>
+    <circle cx="860" cy="268" r="22" class="halo side"/>
+    <circle cx="450" cy="24" r="16" class="halo top"/>
+    <circle class="b top" cx="60" cy="61" r="5"/>
+    <circle class="p top" cx="180" cy="35" r="4"/>
+    <circle class="b top" cx="450" cy="24" r="6"/>
+    <circle class="b top" cx="720" cy="33" r="4"/>
+    <circle class="p top" cx="840" cy="55" r="6"/>
+    <circle class="p side" cx="110" cy="166" r="7"/>
+    <circle class="b side" cx="800" cy="158" r="5"/>
+    <circle class="b side" cx="50" cy="276" r="4.5"/>
+    <circle class="p side" cx="860" cy="268" r="8"/>
+    <circle class="b bottom" cx="120" cy="358" r="6"/>
+    <circle class="p bottom" cx="790" cy="358" r="5"/>
+    <circle class="p bottom" cx="300" cy="374" r="4"/>
+    <circle class="b bottom" cx="600" cy="374" r="4"/>
+  </g>
+
+  <g class="d">
+    <text x="450" y="98" class="hello">Hi, I’m</text>
+    <text x="450" y="170" class="name">Marko Sawall</text>
+    <text x="450" y="219" class="role">Sales · Partnerships · Strategic Alliances</text>
+    <rect x="414" y="241" width="72" height="4" rx="2" fill="url(#accent)"/>
+    <text x="450" y="287" class="eco">GitHub <tspan class="sep">·</tspan> Microsoft <tspan class="sep">·</tspan> Xebia</text>
+    <text x="450" y="334" class="tagline">Connecting people, technology and partnerships.</text>
+  </g>
+  <g class="m">
+    <text x="450" y="72" class="hello">Hi, I’m</text>
+    <text x="450" y="159" class="name">Marko Sawall</text>
+    <text x="450" y="221" class="role">Sales · Partnerships · Strategic Alliances</text>
+    <text x="450" y="283" class="eco">GitHub <tspan class="sep">·</tspan> Microsoft <tspan class="sep">·</tspan> Xebia</text>
+    <text x="450" y="341" class="tagline">Connecting people, technology and partnerships.</text>
+  </g>
+</svg>

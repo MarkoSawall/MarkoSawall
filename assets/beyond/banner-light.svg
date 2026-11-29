@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="t">
+  <title id="t">Curiosity doesn’t end with the working day.</title>
+  <defs>
+    <linearGradient id="txt" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0969da"/>
+      <stop offset="1" stop-color="#8250df"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0.035"/>
+      <stop offset="1" stop-color="#8250df" stop-opacity="0.063"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; text-anchor: middle; font-style: italic; font-weight: 600; fill: url(#txt); }
+      .t { font-size: 34px; letter-spacing: -0.3px; }
+      .orbit { fill: none; stroke: url(#txt); stroke-width: 1.25; stroke-opacity: 0.45; stroke-dasharray: 3 7; }
+      .dot { fill: url(#txt); }
+      .sp { fill: url(#txt); opacity: 0.85; }
+      .m { display: none; }
+      @media (max-width: 560px) {
+        .d { display: none; }
+        .m { display: inline; }
+        .t { font-size: 52px; letter-spacing: -0.8px; }
+        .deco { opacity: 0.6; }
+      }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="149" rx="20" fill="url(#bg)" stroke="#d1d9e0"/>
+  <g aria-hidden="true" class="deco">
+    <ellipse class="orbit" cx="92" cy="75" rx="62" ry="26" transform="rotate(-18 92 75)"/>
+    <circle class="dot" cx="40" cy="96" r="4"/>
+    <circle class="dot" cx="146" cy="52" r="3"/>
+    <path class="sp" transform="translate(92 75) scale(1.4)" d="M0 -10L2.4 -2.4 10 0 2.4 2.4 0 10 -2.4 2.4 -10 0 -2.4 -2.4z"/>
+    <path class="sp" transform="translate(150 108) scale(0.7)" d="M0 -10L2.4 -2.4 10 0 2.4 2.4 0 10 -2.4 2.4 -10 0 -2.4 -2.4z"/>
+    <ellipse class="orbit" cx="808" cy="75" rx="62" ry="26" transform="rotate(18 808 75)"/>
+    <circle class="dot" cx="860" cy="96" r="4"/>
+    <circle class="dot" cx="754" cy="52" r="3"/>
+    <path class="sp" transform="translate(808 75) scale(1.4)" d="M0 -10L2.4 -2.4 10 0 2.4 2.4 0 10 -2.4 2.4 -10 0 -2.4 -2.4z"/>
+    <path class="sp" transform="translate(748 106) scale(0.7)" d="M0 -10L2.4 -2.4 10 0 2.4 2.4 0 10 -2.4 2.4 -10 0 -2.4 -2.4z"/>
+  </g>
+  <text class="t d" x="450" y="87">Curiosity doesn’t end with the working day.</text>
+  <g class="m">
+    <text class="t" x="450" y="66">Curiosity doesn’t end</text>
+    <text class="t" x="450" y="122">with the working day.</text>
+  </g>
+</svg>
