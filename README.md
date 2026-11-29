@@ -9,6 +9,16 @@
 
 At [Xebia](https://xebia.com), I connect people, ideas and opportunities across the GitHub and Microsoft ecosystem. I’m passionate about meaningful partnerships, AI-powered software development and the communities that make technology more than just technology.
 
+<!--
+  Personal-story layout: the introduction leads, the photo and caption close the section.
+  The same markup is used at every width; GitHub's max-width: 100% scales the photo on narrow phones.
+  The caption uses &nbsp; so "I take it home." stays on one line. Edit the caption text freely.
+-->
+<p align="center">
+  <picture><img src="./assets/about/github-event-portrait.jpg" width="280" alt="Marko carrying a large GitHub sign at a technology event."></picture><br>
+  <em>Some people talk about GitHub. I&nbsp;take&nbsp;it&nbsp;home.</em>
+</p>
+
 ## Certifications & credentials
 
 Credentials from my public [Credly profile](https://www.credly.com/users/marko-sawall), updated automatically and shown newest first. Expired credentials remain listed; the **Active** count includes only those that have not expired.
